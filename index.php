@@ -258,7 +258,7 @@ $foo = "1";  // mula-mula $foo dalam bentuk string (ASCII 49)
 $foo *= 2;   // $foo sekarang adalah integer (2) dengan mmenggunakan fungsi  * kita bisa mengkonversi suatu tipe data
 $foo = $foo * 1.3;  // $foo sekarang adalah float (2.6)
 $foo = 5 * "10 Little Piggies"; // $foo sekarang adalah integer (50)
-$foo = 5 * "10 Small Pigs";     // $foo sekarang adalah integer (50)
+$foo = 5 * "10 Small Pigsap";     // $foo sekarang adalah integer (50)
 
 // mmengahpus Variabel dari Memori
 
